@@ -1,0 +1,43 @@
+---
+import Layout from '../templates/producto/Layout.astro';
+import Nav from '../templates/producto/Nav.astro';
+import Hero from '../templates/producto/Hero.astro';
+import Features from '../templates/producto/Features.astro';
+import HowItWorks from '../templates/producto/HowItWorks.astro';
+import Pricing from '../templates/producto/Pricing.astro';
+import Faq from '../templates/producto/Faq.astro';
+import CtaFinal from '../templates/producto/CtaFinal.astro';
+import Footer from '../templates/producto/Footer.astro';
+import { data } from '../templates/producto/data';
+
+const title = `${data.brand.name} — ${data.brand.tagline}`;
+const description = data.hero.subtitle;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: data.brand.name,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Web, iOS, Android',
+  description: data.footer.description,
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'COP',
+  },
+};
+---
+
+<Layout title={title} description={description}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
+  </Fragment>
+  <Nav data={data} />
+  <Hero data={data} />
+  <Features data={data} />
+  <HowItWorks data={data} />
+  <Pricing data={data} />
+  <Faq data={data} />
+  <CtaFinal data={data} />
+  <Footer data={data} />
+</Layout>
