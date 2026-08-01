@@ -95,11 +95,14 @@ const breadcrumbJsonLd = {
       <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} is:inline />
     )}
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    {/* Fuente autoalojada (ver @font-face en _shared/base.css). Solo el subset
+        latin se preloadea: latin-ext queda a demanda por su unicode-range. */}
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href={`${basePath}/fonts/inter-latin.woff2`}
+      crossorigin
     />
 
     {heroPreload && <link rel="preload" as="image" href={heroPreload} fetchpriority="high" />}

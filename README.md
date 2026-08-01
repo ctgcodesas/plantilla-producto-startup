@@ -37,7 +37,7 @@ simula un producto que no existe y no puede pasar por uno real ante un buscador.
 
 - Emite `<meta name="robots" content="noindex, follow">`.
 - **No** emite el JSON-LD del producto (`SoftwareApplication`, con su oferta).
-- **No** genera sitemap.
+- **No** genera sitemap, ni lo anuncia en `robots.txt`.
 
 Un sitio de cliente se construye SIN esa variable: ahí el producto sí existe y
 todo eso debe salir.
@@ -46,8 +46,11 @@ todo eso debe salir.
 
 - **`src/templates/producto/data.ts`** — marca, hero, funcionalidades, pasos,
   planes de precios, FAQ y footer. Editas ese archivo y el sitio se actualiza.
+- **`public/fonts/`** — las tipografías van autoalojadas (`@font-face` en
+  `src/templates/_shared/base.css`). No se piden a Google Fonts: esa hoja
+  bloqueaba el render.
 - **`astro.config.mjs`** — ajusta `site` con el dominio definitivo (afecta el
-  canonical, el sitemap y las etiquetas Open Graph).
+  canonical, el sitemap, `robots.txt` y las etiquetas Open Graph).
 - **`public/favicon.svg`** y **`public/og.png`** — reemplázalos por los del cliente.
 
 ## Despliegue
