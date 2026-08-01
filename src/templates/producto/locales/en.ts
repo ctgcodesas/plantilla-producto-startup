@@ -25,7 +25,9 @@ export const dataEn: ProductoData = {
   },
   trustedBy: {
     label: 'Trusted by teams at',
-    logos: ['Rappi', 'Tributi', 'Truora', 'Frubana', 'La Haus', 'Habi'],
+    // Nombres inventados a propósito: el producto es ficticio y poner marcas
+    // reales insinuaría que lo usan.
+    logos: ['Distrimar', 'Kaviva', 'Nodo Verde', 'Almacenes Solar', 'Textiles Yuma', 'Grupo Sabana'],
   },
   features: {
     eyebrow: 'Product',
