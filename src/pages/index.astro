@@ -41,11 +41,13 @@ const jsonLd = {
     {!isDemo && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />}
   </Fragment>
   <Nav data={data} />
-  <Hero data={data} />
-  <Features data={data} />
-  <HowItWorks data={data} />
-  <Pricing data={data} />
-  <Faq data={data} />
-  <CtaFinal data={data} />
+  <main>
+    <Hero data={data} />
+    <Features data={data} />
+    <HowItWorks data={data} />
+    <Pricing data={data} />
+    <Faq data={data} />
+    <CtaFinal data={data} />
+  </main>
   <Footer data={data} />
 </Layout>

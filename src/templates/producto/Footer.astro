@@ -46,7 +46,7 @@ const socialIcon: Record<string, string> = {
       <div class="grid sm:grid-cols-3 gap-8">
         {data.footer.columns.map((col) => (
           <div>
-            <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-4">{col.title}</p>
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-4">{col.title}</p>
             <ul class="space-y-2.5">
               {col.links.map((link) => (
                 <li>
@@ -62,8 +62,8 @@ const socialIcon: Record<string, string> = {
     </div>
 
     <div class="mt-12 pt-6 border-t border-slate-800 flex flex-col sm:flex-row justify-between items-center gap-3">
-      <p class="text-xs text-slate-500">{data.footer.copyright}</p>
-      <p class="text-xs text-slate-500">
+      <p class="text-xs text-slate-400">{data.footer.copyright}</p>
+      <p class="text-xs text-slate-400">
         Hecho con
         <a href="https://ferser.co" class="text-slate-300 hover:text-white font-semibold transition-colors">Ferser</a>
       </p>

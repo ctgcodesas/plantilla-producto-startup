@@ -138,10 +138,10 @@ const { data } = Astro.props;
 {/* Trusted by */}
 <section class="py-12 bg-slate-50/50 border-y border-slate-100">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-    <p class="text-center text-xs font-bold uppercase tracking-wider text-slate-400 mb-6">{data.trustedBy.label}</p>
+    <p class="text-center text-xs font-bold uppercase tracking-wider text-slate-600 mb-6">{data.trustedBy.label}</p>
     <div class="flex flex-wrap items-center justify-center gap-8 lg:gap-12">
       {data.trustedBy.logos.map((logo) => (
-        <span class="text-lg sm:text-xl font-bold tracking-tight text-slate-400 hover:text-slate-600 transition-colors">
+        <span class="text-lg sm:text-xl font-bold tracking-tight text-slate-600 hover:text-slate-900 transition-colors">
           {logo}
         </span>
       ))}
